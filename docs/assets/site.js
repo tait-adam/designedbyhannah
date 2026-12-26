@@ -1,19 +1,17 @@
 const header = document.querySelector('.site-header');
-const nav = document.getElementById('mobile-nav');
+const nav = document.getElementById('small-screen-nav');
 const toggle = document.querySelector('.menu-toggle');
-const paint = () => header.classList.toggle('solid', scrollY > 8 || nav.classList.contains('open'));
+const paint = () => header.classList.toggle('is-solid', scrollY > 8 || nav.classList.contains('is-open'));
 addEventListener('scroll', paint, { passive: true });
 toggle.addEventListener('click', () => {
-  const open = nav.classList.toggle('open');
+  const open = nav.classList.toggle('is-open');
   toggle.setAttribute('aria-expanded', open);
   toggle.setAttribute('aria-label', open ? toggle.dataset.close : toggle.dataset.open);
-  toggle.querySelector('.i-open').classList.toggle('hidden', open);
-  toggle.querySelector('.i-close').classList.toggle('hidden', !open);
   paint();
 });
 paint();
 
-const menus = [...document.querySelectorAll('.lang')];
+const menus = [...document.querySelectorAll('.language')];
 addEventListener('click', e => menus.forEach(m => m.contains(e.target) || (m.open = false)));
 addEventListener('keydown', e => e.key === 'Escape' && menus.forEach(m => (m.open = false)));
 
