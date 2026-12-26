@@ -197,6 +197,8 @@ def contact(lang):
 <div class="flex items-center gap-3"><input type="checkbox" class="check" id="subscribe" name="subscribe" value="yes"><label class="text-sm text-foreground/80 font-normal cursor-pointer" for="subscribe">{e(c['subscribe'])}</label></div>
 {inp('subject')}
 <div class="space-y-2"><label class="text-base font-medium text-foreground" for="message">{e(c['message'])} <span class="text-foreground/50 font-normal">{e(c['required'])}</span></label><textarea class="{field} min-h-[80px] text-sm resize-y" rows="7" id="message" name="message" required></textarea></div>
+<div class="trap" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<input type="hidden" name="language" value="{lang}">
 <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:opacity-50 rounded-full px-10 h-12 text-sm uppercase tracking-[0.25em] bg-secondary text-secondary-foreground hover:bg-secondary/80" type="submit">{e(c['submit'])}</button>
 </form></div></div></section><div id="toast" class="toast" role="status" hidden><strong></strong><p class="text-sm"></p></div></main>''',
           [{'@type': 'ContactPage', 'name': c['metaTitle'], 'url': URL + path(lang, 'contact'), 'inLanguage': lang, 'about': {'@id': URL + '/#business'}}, business(lang)])
