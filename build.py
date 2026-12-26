@@ -1,19 +1,23 @@
 #!/usr/bin/env python3
 """Builds the website into docs/ from the files in content/ and src/.  Run: python3 build.py"""
-import json, shutil, datetime
+import datetime, hashlib, json, shutil
 from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'docs'
 load = lambda n: json.loads((ROOT / 'content' / f'{n}.json').read_text('utf8'))
-SITE, PROJECTS, IMAGES = load('site'), load('projects'), load('images')
+SITE, PROJECTS, IMAGES, ALTS = load('site'), load('projects'), load('images'), load('photo-descriptions')
 LANGS = ['en', 'es', 'ca']
 UI = {l: load(l) for l in LANGS}
 URL, BASE = SITE['url'], SITE['base_path']
 YEAR = datetime.date.today().year
 e = lambda s: escape(str(s), quote=True)
 asset = lambda p: f'{BASE}/assets/{p}'
+public = lambda p: f'{URL}/assets/{p}'  # full address on the real domain, for search engines
+TODAY = datetime.date.today().isoformat()
+DATES_FILE = ROOT / 'content/last-changed.json'  # so the sitemap only reports real changes
+DATES = json.loads(DATES_FILE.read_text()) if DATES_FILE.exists() else {}
 
 GRID = '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw'
 BODY = '(min-width: 1024px) min(1200px, 90vw), 100vw'
@@ -106,7 +110,7 @@ def footer(lang):
 
 def business(lang):
     return {'@type': 'LocalBusiness', '@id': URL + '/#business', 'name': 'Designed by Hannah', 'description': UI[lang]['home']['metaDescription'],
-            'url': URL + '/', 'email': SITE['email'], 'image': URL + asset('img/share-casa-mallarenga.jpg'), 'areaServed': 'Barcelona',
+            'url': URL + '/', 'email': SITE['email'], 'image': public('img/share-casa-mallarenga.jpg'), 'areaServed': ['Barcelona'] + sorted({p['location'][lang] for p in PROJECTS}),
             'address': {'@type': 'PostalAddress', 'addressLocality': 'Barcelona', 'addressCountry': 'ES'},
             'founder': {'@type': 'Person', '@id': URL + '/#hannah', 'name': 'Hannah', 'url': URL + '/about'},
             'sameAs': [SITE['instagram'], SITE['facebook']]}
@@ -127,7 +131,7 @@ def write(lang, page, title, desc, content, ld, share='casa-mallarenga', kind='w
 {alts}<link rel="alternate" hreflang="x-default" href="{URL}{path('en', page)}">
 <meta property="og:type" content="{kind}"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{here}"><meta property="og:locale" content="{ {'en': 'en_GB', 'es': 'es_ES', 'ca': 'ca_ES'}[lang]}">
-<meta property="og:image" content="{URL}{asset(f'img/share-{share}.jpg')}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="{public(f'img/share-{share}.jpg')}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(ALTS[share][lang])}"><meta property="og:site_name" content="Designed by Hannah"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{BASE}/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&amp;family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&amp;display=swap">
@@ -142,6 +146,9 @@ def write(lang, page, title, desc, content, ld, share='casa-mallarenga', kind='w
 </body>
 </html>
 '''
+    mark = hashlib.sha256((title + desc + content + data).replace(BASE + '/', '/').encode()).hexdigest()[:16]
+    if DATES.get(path(lang, page), {}).get('mark') != mark:
+        DATES[path(lang, page)] = {'mark': mark, 'date': TODAY}
     rel = path(lang, page).lstrip('/')
     target = OUT / (rel + 'index.html' if rel == '' or rel.endswith('/') else rel + '.html')
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -150,7 +157,7 @@ def write(lang, page, title, desc, content, ld, share='casa-mallarenga', kind='w
 
 def home(lang):
     h = UI[lang]['home']
-    cards = ''.join(f'''<a class="group block photo-card" href="{BASE}{path(lang, 'photo/' + p['slug'])}"><div class="aspect-[4/5] overflow-hidden bg-muted">{picture(p['cover'], p['title'][lang], GRID, i == 0)}</div>
+    cards = ''.join(f'''<a class="group block photo-card" href="{BASE}{path(lang, 'photo/' + p['slug'])}"><div class="aspect-[4/5] overflow-hidden bg-muted">{picture(p['cover'], ALTS[p['cover']][lang], GRID, i == 0)}</div>
 <div class="pt-4"><h2 class="font-display leading-tight text-foreground group-hover:text-accent-foreground transition-colors text-[clamp(1.35rem,1.75vw,1.85rem)]">{e(p['title'][lang])}</h2><p class="mt-1 text-xs uppercase tracking-[0.2em] text-muted-foreground">{e(p['location'][lang])}</p></div></a>
 ''' for i, p in enumerate(PROJECTS))
     write(lang, '', h['metaTitle'], h['metaDescription'], f'''<main><section class="{GUT} pt-[clamp(8rem,12vw,10rem)] pb-[clamp(3rem,6vw,5rem)]">
@@ -175,7 +182,7 @@ def about(lang):
 <section class="container mx-auto px-4 py-16 md:py-24"><div class="max-w-3xl mx-auto text-center"><p class="text-xs uppercase tracking-[0.35em] text-muted-foreground mb-6">{e(a['closingEyebrow'])}</p><p class="font-display text-2xl md:text-3xl leading-snug text-foreground mb-10">{e(a['closingStatement'])}</p><a class="inline-block text-sm uppercase tracking-[0.25em] text-primary border-b border-primary pb-1 hover:text-accent hover:border-accent transition-colors" href="{BASE}{path(lang)}">{e(a['closingCta'])}</a></div></section>
 </main>''', [{'@type': 'AboutPage', 'name': a['metaTitle'], 'url': URL + path(lang, 'about'), 'inLanguage': lang, 'about': {'@id': URL + '/#hannah'}},
              {'@type': 'Person', '@id': URL + '/#hannah', 'name': 'Hannah', 'jobTitle': UI[lang]['home']['eyebrow'], 'description': a['intro1'],
-              'image': URL + asset('img/hannah-portrait.webp'), 'worksFor': {'@id': URL + '/#business'}}])
+              'image': public('img/hannah-portrait.webp'), 'worksFor': {'@id': URL + '/#business'}}])
 
 
 def contact(lang):
@@ -233,22 +240,21 @@ def rows(body):
 def project(lang, p):
     a, title = UI[lang]['article'], p['title'][lang]
     intro = p['intro'][lang]
-    desc = intro[:157].rstrip() + '…' if len(intro) > 157 else intro
 
     def item(n, b):
         if b['type'] == 'p':
             return f'<p class="item {PROSE}" style="--o:{n}">{e(b["text"][lang])}</p>'
         im, name = IMAGES[b['image']], b['image']
         aspect = 'aspect-[4/5]' if b['orientation'] == 'portrait' else 'aspect-[16/9]'
-        alt = b.get('alt', {}).get(lang, title)
+        alt = ALTS[name][lang]
         return (f'<figure class="item{" first" if n == 0 else ""}" style="--o:{n}"><a class="block w-full border border-border cursor-zoom-in" href="{asset(largest(name))}" data-photo="{n}" data-w="{im["width"]}" data-h="{im["height"]}" data-srcset="{srcset(name, "webp")}">'
                 f'<div class="{aspect} overflow-hidden bg-muted">{picture(name, alt, BODY)}</div></a></figure>')
     story = '\n'.join(f'<div class="row {k}">' + '\n'.join(item(n, b) for n, b in group) + '</div>' for k, group in rows(p['body']))
-    more = ''.join(f'''<a class="group photo-card" href="{BASE}{path(lang, 'photo/' + o['slug'])}"><div class="aspect-[4/5] overflow-hidden bg-muted">{picture(o['cover'], o['title'][lang], GRID)}</div><h2 class="font-display text-2xl mt-4 text-foreground">{e(o['title'][lang])}</h2><p class="mt-1 text-xs uppercase tracking-[0.2em] text-muted-foreground">{e(o['location'][lang])}</p></a>
+    more = ''.join(f'''<a class="group photo-card" href="{BASE}{path(lang, 'photo/' + o['slug'])}"><div class="aspect-[4/5] overflow-hidden bg-muted">{picture(o['cover'], ALTS[o['cover']][lang], GRID)}</div><h2 class="font-display text-2xl mt-4 text-foreground">{e(o['title'][lang])}</h2><p class="mt-1 text-xs uppercase tracking-[0.2em] text-muted-foreground">{e(o['location'][lang])}</p></a>
 ''' for o in [o for o in PROJECTS if o is not p][:3])
     big = 'text-[clamp(1.05rem,1.4vw,1.35rem)] leading-[1.8] opacity-90'
-    write(lang, 'photo/' + p['slug'], f'{title} — Designed by Hannah', desc, f'''<main><article>
-<header class="relative"><div class="h-[60vh] sm:h-[70vh] md:h-[80vh] lg:h-[88vh] w-full overflow-hidden bg-muted">{picture(p['cover'], title, '100vw', True)}</div>
+    write(lang, 'photo/' + p['slug'], f"{title}: {p['searchTitle'][lang]}", p['searchDescription'][lang], f'''<main><article>
+<header class="relative"><div class="h-[60vh] sm:h-[70vh] md:h-[80vh] lg:h-[88vh] w-full overflow-hidden bg-muted">{picture(p['cover'], ALTS[p['cover']][lang], '100vw', True)}</div>
 <div class="{GUT} -mt-[clamp(4rem,10vw,9rem)] relative"><div class="bg-background border border-border p-[clamp(1.5rem,4vw,3.5rem)] w-full"><p class="text-sm uppercase tracking-[0.2em] text-muted-foreground mb-4">{e(p['location'][lang])}, {e(p['date'][lang])}</p><h1 class="font-display text-5xl md:text-7xl lg:text-8xl leading-[1.02] text-foreground">{e(title)}</h1><p class="mt-8 {PROSE}">{e(intro)}</p></div></div></header>
 <div class="{GUT} pt-[clamp(1rem,3vw,2.5rem)] pb-[clamp(3rem,8vw,7rem)]"><div class="story">
 {story}
@@ -259,8 +265,11 @@ def project(lang, p):
 <section class="border-t border-border bg-secondary/40"><div class="{GUT} py-[clamp(3rem,6vw,5rem)]"><p class="text-sm uppercase tracking-[0.25em] text-muted-foreground mb-8">{e(a['continue'])}</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-x-[clamp(1rem,2vw,2rem)] gap-y-10">
 {more}</div></div></section></main>''',
           [{'@type': 'VisualArtwork', 'name': title, 'url': URL + path(lang, 'photo/' + p['slug']), 'inLanguage': lang, 'artform': 'Mural', 'artMedium': 'Hand-painted mural',
-            'description': intro, 'image': list(dict.fromkeys(URL + asset(largest(n)) for n in [p['cover']] + [b['image'] for b in p['body'] if b['type'] == 'img'])),
-            'locationCreated': {'@type': 'Place', 'name': p['location'][lang]}, 'creator': {'@type': 'Person', '@id': URL + '/#hannah', 'name': 'Hannah', 'url': URL + '/about'}}],
+            'description': intro, 'image': list(dict.fromkeys(public(largest(n)) for n in [p['cover']] + [b['image'] for b in p['body'] if b['type'] == 'img'])),
+            'locationCreated': {'@type': 'Place', 'name': p['location'][lang]}, 'creator': {'@type': 'Person', '@id': URL + '/#hannah', 'name': 'Hannah', 'url': URL + '/about'}},
+           {'@type': 'BreadcrumbList', 'itemListElement': [
+               {'@type': 'ListItem', 'position': 1, 'name': UI[lang]['nav']['work'], 'item': URL + path(lang)},
+               {'@type': 'ListItem', 'position': 2, 'name': title, 'item': URL + path(lang, 'photo/' + p['slug'])}]}],
           share=p['cover'], kind='article')
 
 
@@ -268,9 +277,16 @@ def extras():
     pages = ['', 'about', 'contact'] + ['photo/' + p['slug'] for p in PROJECTS]
     urls = ''
     for page in pages:
-        alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{URL}{path(l, page)}"/>' for l in LANGS)
-        urls += ''.join(f'<url><loc>{URL}{path(l, page)}</loc>{alts}</url>\n' for l in LANGS)
-    (OUT / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n{urls}</urlset>\n', 'utf8')
+        alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{URL}{path(l, page)}"/>' for h, l in [*zip(LANGS, LANGS), ('x-default', 'en')])
+        project = next((p for p in PROJECTS if page == 'photo/' + p['slug']), None)
+        photos = []
+        if page == 'about':
+            photos = ['img/hannah-portrait.webp']
+        elif project:
+            photos = dict.fromkeys(largest(n) for n in [project['cover']] + [b['image'] for b in project['body'] if b['type'] == 'img'])
+        images = ''.join(f'<image:image><image:loc>{public(i)}</image:loc></image:image>' for i in photos)
+        urls += ''.join(f'<url><loc>{URL}{path(l, page)}</loc><lastmod>{DATES[path(l, page)]["date"]}</lastmod>{alts}{images}</url>\n' for l in LANGS)
+    (OUT / 'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n{urls}</urlset>\n', 'utf8')
     (OUT / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {URL}/sitemap.xml\n')
     projects = '\n'.join(f"- [{p['title']['en']}]({URL}/photo/{p['slug']}): {p['location']['en']}, {p['date']['en']}. {p['intro']['en']}" for p in PROJECTS)
     (OUT / 'llms.txt').write_text(f'''# Designed by Hannah
@@ -302,4 +318,5 @@ for l in LANGS:
     for p in PROJECTS:
         project(l, p)
 extras()
+DATES_FILE.write_text(json.dumps(DATES, indent=1) + '\n')
 print(f'Built {len(LANGS) * (3 + len(PROJECTS))} pages into {OUT}')

@@ -1,0 +1,147 @@
+{
+  "casa-mallarenga": {
+    "en": "Hand-painted tropical mural with crimson palms, green monstera and a tall blue leaf on a white outdoor wall",
+    "es": "Mural tropical pintado a mano con palmas carmesí, monstera verde y una gran hoja azul sobre una pared exterior blanca",
+    "ca": "Mural tropical pintat a mà amb palmes carmesí, monstera verda i una gran fulla blava sobre una paret exterior blanca"
+  },
+  "casa-mallarenga-1": {
+    "en": "Mural detail: tall blue leaf beside dark green monstera and pale palm fronds",
+    "es": "Detalle del mural: gran hoja azul junto a monstera verde oscuro y palmas pálidas",
+    "ca": "Detall del mural: gran fulla blava al costat de monstera verd fosc i palmes pàl·lides"
+  },
+  "casa-mallarenga-2": {
+    "en": "Mural detail: burgundy and ochre fronds over a pale mint palm",
+    "es": "Detalle del mural: hojas burdeos y ocre sobre una palma verde menta",
+    "ca": "Detall del mural: fulles bordeus i ocre sobre una palma verd menta"
+  },
+  "casa-mallarenga-3": {
+    "en": "Mural detail: crimson fan palm above green leaves and monstera",
+    "es": "Detalle del mural: palma de abanico carmesí sobre hojas verdes y monstera",
+    "ca": "Detall del mural: palma de ventall carmesí sobre fulles verdes i monstera"
+  },
+  "casa-mallarenga-4": {
+    "en": "Close-up of brushwork on a crimson palm leaf with a soft beige frond behind",
+    "es": "Primer plano de las pinceladas en una palma carmesí con una hoja beige detrás",
+    "ca": "Primer pla de les pinzellades en una palma carmesí amb una fulla beix al darrere"
+  },
+  "casa-mallarenga-5": {
+    "en": "Mural detail: blue leaf between monstera and a golden orange frond",
+    "es": "Detalle del mural: hoja azul entre monstera y una rama naranja dorado",
+    "ca": "Detall del mural: fulla blava entre monstera i una branca taronja daurat"
+  },
+  "casa-mallarenga-6": {
+    "en": "Mural detail: golden orange frond and deep blue leaf on a textured white wall",
+    "es": "Detalle del mural: rama naranja dorado y hoja azul intenso sobre una pared blanca con textura",
+    "ca": "Detall del mural: branca taronja daurat i fulla blau intens sobre una paret blanca amb textura"
+  },
+  "holalara-mural-detail": {
+    "en": "Holalara lettering over overlapping teal circles with yellow and coral accents",
+    "es": "Rótulo Holalara sobre círculos turquesa superpuestos con detalles en amarillo y coral",
+    "ca": "Rètol Holalara sobre cercles turquesa superposats amb detalls en groc i corall"
+  },
+  "holalara-mural-wide": {
+    "en": "Large geometric mural in teal, yellow and coral behind a wooden table in a Spanish school classroom",
+    "es": "Gran mural geométrico en turquesa, amarillo y coral detrás de una mesa de madera en un aula de una escuela de español",
+    "ca": "Gran mural geomètric en turquesa, groc i corall darrere d'una taula de fusta en una aula d'una escola d'espanyol"
+  },
+  "holalara-signage": {
+    "en": "Round sign reading Holalara Spanish Classes, in the same teal, yellow and coral design as the mural",
+    "es": "Letrero redondo con el texto Holalara Spanish Classes, con el mismo diseño turquesa, amarillo y coral del mural",
+    "ca": "Rètol rodó amb el text Holalara Spanish Classes, amb el mateix disseny turquesa, groc i corall del mural"
+  },
+  "computer-game-room": {
+    "en": "Attic games room with cartoon gaming murals on both walls, a gaming chair and a yellow bean bag",
+    "es": "Sala de juegos abuhardillada con murales de videojuegos en ambas paredes, silla gaming y puf amarillo",
+    "ca": "Sala de jocs a les golfes amb murals de videojocs a les dues parets, cadira gaming i puf groc"
+  },
+  "computer-game-room-detail-1": {
+    "en": "Colourful cartoon mural of game controllers, consoles, a steering wheel and a Pow speech burst",
+    "es": "Mural de estilo cómic lleno de color con mandos, consolas, un volante y un estallido Pow",
+    "ca": "Mural d'estil còmic ple de color amb comandaments, consoles, un volant i un esclat Pow"
+  },
+  "computer-game-room-detail-2": {
+    "en": "Cartoon mural of consoles, headphones, a microphone and a Bam speech burst",
+    "es": "Mural de estilo cómic con consolas, auriculares, un micrófono y un estallido Bam",
+    "ca": "Mural d'estil còmic amb consoles, auriculars, un micròfon i un esclat Bam"
+  },
+  "noa-rabbit": {
+    "en": "Realistic mural of a rabbit in a green jacket flying a paper aeroplane marked No Ordinary Rabbit",
+    "es": "Mural realista de un conejo con chaqueta verde volando en un avión de papel con el texto No Ordinary Rabbit",
+    "ca": "Mural realista d'un conill amb jaqueta verda volant en un avió de paper amb el text No Ordinary Rabbit"
+  },
+  "noa-leaves": {
+    "en": "NOA No Ordinary Artists logo wall surrounded by large hand-painted leaves in teal and blue",
+    "es": "Pared con el logotipo de NOA No Ordinary Artists rodeado de grandes hojas pintadas a mano en verde azulado y azul",
+    "ca": "Paret amb el logotip de NOA No Ordinary Artists envoltat de grans fulles pintades a mà en verd blavós i blau"
+  },
+  "noa-logo-wall": {
+    "en": "NOA shop sign with teal and blue leaves above the studio entrance",
+    "es": "Letrero de NOA con hojas en verde azulado y azul sobre la entrada del estudio",
+    "ca": "Rètol de NOA amb fulles en verd blavós i blau sobre l'entrada de l'estudi"
+  },
+  "bangs-hair-studio": {
+    "en": "Hair salon with a botanical mural of peach flowers and green leaves around the mirror and window",
+    "es": "Peluquería con un mural botánico de flores melocotón y hojas verdes alrededor del espejo y la ventana",
+    "ca": "Perruqueria amb un mural botànic de flors préssec i fulles verdes al voltant del mirall i la finestra"
+  },
+  "teal-jungle": {
+    "en": "Bedroom at night with fairy lights on dark panelling beside a teal jungle mural",
+    "es": "Dormitorio de noche con luces sobre paneles oscuros junto a un mural de jungla turquesa",
+    "ca": "Dormitori de nit amb llums sobre panells foscos al costat d'un mural de jungla turquesa"
+  },
+  "teal-jungle-2": {
+    "en": "Bedroom with teal jungle murals on two walls, gold leaf details and dark wood panelling",
+    "es": "Dormitorio con murales de jungla turquesa en dos paredes, detalles en pan de oro y paneles de madera oscura",
+    "ca": "Dormitori amb murals de jungla turquesa en dues parets, detalls en pa d'or i panells de fusta fosca"
+  },
+  "teal-jungle-3": {
+    "en": "Close-up of jungle leaves outlined in gold leaf on a teal bedroom wall",
+    "es": "Primer plano de hojas de jungla perfiladas en pan de oro sobre una pared turquesa",
+    "ca": "Primer pla de fulles de jungla perfilades en pa d'or sobre una paret turquesa"
+  },
+  "pastel-rainbow": {
+    "en": "Children's bedroom with a pastel rainbow mural arching across three walls around the window",
+    "es": "Dormitorio infantil con un mural de arcoíris pastel que recorre tres paredes alrededor de la ventana",
+    "ca": "Dormitori infantil amb un mural d'arc de Sant Martí pastel que recorre tres parets al voltant de la finestra"
+  },
+  "pastel-rainbow-2": {
+    "en": "Pastel rainbow mural in pink, yellow and lilac ending in a white cloud",
+    "es": "Mural de arcoíris pastel en rosa, amarillo y lila que termina en una nube blanca",
+    "ca": "Mural d'arc de Sant Martí pastel en rosa, groc i lila que acaba en un núvol blanc"
+  },
+  "pastel-rainbow-3": {
+    "en": "Pastel rainbow mural curving around the corner of a children's bedroom",
+    "es": "Mural de arcoíris pastel que rodea la esquina de un dormitorio infantil",
+    "ca": "Mural d'arc de Sant Martí pastel que envolta la cantonada d'un dormitori infantil"
+  },
+  "hot-air-balloons": {
+    "en": "Children's playroom mural of vintage hot air balloons above a row of pastel beach huts",
+    "es": "Mural de cuarto de juegos infantil con globos aerostáticos de estilo vintage sobre casetas de playa en tonos pastel",
+    "ca": "Mural de sala de jocs infantil amb globus aerostàtics d'estil vintage sobre casetes de platja en tons pastel"
+  },
+  "hot-air-balloons-1": {
+    "en": "Corner of the playroom mural with four hot air balloons and colourful beach huts",
+    "es": "Esquina del mural del cuarto de juegos con cuatro globos aerostáticos y casetas de playa de colores",
+    "ca": "Cantonada del mural de la sala de jocs amb quatre globus aerostàtics i casetes de platja de colors"
+  },
+  "hot-air-balloons-2": {
+    "en": "Hand-painted coral and mauve hot air balloon on a blue wall",
+    "es": "Globo aerostático coral y malva pintado a mano sobre una pared azul",
+    "ca": "Globus aerostàtic corall i malva pintat a mà sobre una paret blava"
+  },
+  "hot-air-balloons-3": {
+    "en": "Hand-painted yellow hot air balloon with a basket and sandbags",
+    "es": "Globo aerostático amarillo pintado a mano con cesta y sacos de arena",
+    "ca": "Globus aerostàtic groc pintat a mà amb cistella i sacs de sorra"
+  },
+  "hot-air-balloons-4": {
+    "en": "Hand-painted hot air balloon with coral and sage green stripes",
+    "es": "Globo aerostático pintado a mano con rayas coral y verde salvia",
+    "ca": "Globus aerostàtic pintat a mà amb ratlles corall i verd sàlvia"
+  },
+  "hot-air-balloons-5": {
+    "en": "Hand-painted striped airship with a wooden boat and yellow sail",
+    "es": "Dirigible a rayas pintado a mano con una barca de madera y una vela amarilla",
+    "ca": "Dirigible de ratlles pintat a mà amb una barca de fusta i una vela groga"
+  }
+}

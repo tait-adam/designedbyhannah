@@ -82,7 +82,17 @@
           "ca": "El mural acabat ha transformat per complet la zona en un acollidor teló de fons per relaxar-se, menjar i gaudir del sol mediterrani, i estic encantada que el client estigui tan satisfet amb el resultat."
         }
       }
-    ]
+    ],
+    "searchTitle": {
+      "en": "Tropical Outdoor Mural in Olivella",
+      "es": "Mural tropical exterior en Olivella",
+      "ca": "Mural tropical exterior a Olivella"
+    },
+    "searchDescription": {
+      "en": "A vibrant hand-painted tropical mural for the pool and dining area of Casa Mallarenga, a private home and holiday rental in Olivella, near Barcelona.",
+      "es": "Mural tropical pintado a mano para la zona de piscina y comedor de Casa Mallarenga, vivienda y alojamiento vacacional en Olivella, cerca de Barcelona.",
+      "ca": "Mural tropical pintat a mà per a la zona de piscina i menjador de Casa Mallarenga, habitatge i allotjament vacacional a Olivella, a prop de Barcelona."
+    }
   },
   {
     "slug": "holalara-spanish-school",
@@ -147,7 +157,17 @@
           "ca": "Després de la renovació, tant el mural com la senyalització s'integren a la perfecció en l'espai, realçant l'estètica general i contribuint a un entorn d'aprenentatge acollidor i ben equilibrat."
         }
       }
-    ]
+    ],
+    "searchTitle": {
+      "en": "Spanish School Mural in Sitges",
+      "es": "Mural para escuela en Sitges",
+      "ca": "Mural per a escola a Sitges"
+    },
+    "searchDescription": {
+      "en": "A bold geometric mural and matching exterior sign for HolaLara Spanish School in Sitges, designed to brighten the classroom without distracting students.",
+      "es": "Mural geométrico y letrero exterior a juego para HolaLara Spanish School en Sitges, pensado para dar vida al aula sin distraer a los estudiantes.",
+      "ca": "Mural geomètric i rètol exterior a joc per a HolaLara Spanish School a Sitges, pensat per donar vida a l'aula sense distreure els estudiants."
+    }
   },
   {
     "slug": "computer-game-room",
@@ -204,7 +224,17 @@
           "ca": "Si tens una zona a casa teva o al teu lloc de treball que sembla oblidada o infrautilitzada, un mural pot ser una manera estupenda de reimaginar i redefinir el seu propòsit."
         }
       }
-    ]
+    ],
+    "searchTitle": {
+      "en": "Children's Mural in Sant Pere de Ribes",
+      "es": "Mural infantil en Sant Pere de Ribes",
+      "ca": "Mural infantil a Sant Pere de Ribes"
+    },
+    "searchDescription": {
+      "en": "A colourful gaming mural that turned an unused nook between two bedrooms into a children's computer den in Sant Pere de Ribes, near Barcelona.",
+      "es": "Un colorido mural de videojuegos que convirtió un rincón sin uso entre dos dormitorios en una sala de juegos infantil en Sant Pere de Ribes.",
+      "ca": "Un mural de videojocs ple de color que va convertir un racó sense ús entre dos dormitoris en una sala de jocs infantil a Sant Pere de Ribes."
+    }
   },
   {
     "slug": "noa-no-ordinary-artists",
@@ -261,7 +291,17 @@
         "orientation": "landscape",
         "image": "noa-rabbit"
       }
-    ]
+    ],
+    "searchTitle": {
+      "en": "Art Studio Murals",
+      "es": "Murales para estudio de arte",
+      "ca": "Murals per a estudi d'art"
+    },
+    "searchDescription": {
+      "en": "A hand-painted logo wall and a realistic rabbit mural for NOA, No Ordinary Artists, a multi-purpose art studio in Sant Pere de Ribes, near Barcelona.",
+      "es": "Pared con logotipo pintada a mano y mural realista de un conejo para NOA, No Ordinary Artists, un estudio de arte en Sant Pere de Ribes.",
+      "ca": "Paret amb logotip pintada a mà i mural realista d'un conill per a NOA, No Ordinary Artists, un estudi d'art a Sant Pere de Ribes."
+    }
   },
   {
     "slug": "bangs-hair-studio",
@@ -308,7 +348,17 @@
           "ca": "Treballant dins d'aquests paràmetres, vaig desenvolupar una paleta i un disseny acurats, en sintonia amb la temàtica triada per l'Andrea. El resultat final és un espai que resulta alhora relaxant i visualment atractiu, que millora l'experiència general del client sense descuidar les necessitats pràctiques de l'entorn del saló."
         }
       }
-    ]
+    ],
+    "searchTitle": {
+      "en": "Hair Salon Mural in Olivella",
+      "es": "Mural para peluquería en Olivella",
+      "ca": "Mural per a perruqueria a Olivella"
+    },
+    "searchDescription": {
+      "en": "A soft botanical mural for Bangs Hair Studio in Olivella, with a balanced colour palette chosen so it never casts unwanted tones onto clients' hair.",
+      "es": "Mural botánico de tonos suaves para Bangs Hair Studio en Olivella, con una paleta equilibrada que no proyecta tonos no deseados sobre el cabello.",
+      "ca": "Mural botànic de tons suaus per a Bangs Hair Studio a Olivella, amb una paleta equilibrada que no projecta tons no desitjats sobre els cabells."
+    }
   },
   {
     "slug": "teal-jungle",
@@ -381,7 +431,17 @@
           "ca": "Amb base a la zona de Barcelona, treballo estretament amb els clients per desenvolupar dissenys meditats i transformadors que donen nova vida als seus entorns."
         }
       }
-    ]
+    ],
+    "searchTitle": {
+      "en": "Bedroom Mural in Olivella",
+      "es": "Mural de dormitorio en Olivella",
+      "ca": "Mural de dormitori a Olivella"
+    },
+    "searchDescription": {
+      "en": "A teal jungle mural with gold leaf detailing that brings a luxury hotel feel to a private bedroom in Olivella, near Barcelona. Hand-painted by Hannah.",
+      "es": "Mural de jungla turquesa con detalles en pan de oro que da un aire de hotel de lujo a un dormitorio en Olivella, cerca de Barcelona.",
+      "ca": "Mural de jungla turquesa amb detalls en pa d'or que dona un aire d'hotel de luxe a un dormitori a Olivella, a prop de Barcelona."
+    }
   },
   {
     "slug": "pastel-rainbow",
@@ -438,7 +498,17 @@
         "orientation": "portrait",
         "image": "pastel-rainbow-3"
       }
-    ]
+    ],
+    "searchTitle": {
+      "en": "Children's Bedroom Mural in Sitges",
+      "es": "Mural infantil en Sitges",
+      "ca": "Mural infantil a Sitges"
+    },
+    "searchDescription": {
+      "en": "A pastel rainbow mural across three walls of a shared children's bedroom in Sitges: bright and playful, yet calm enough for sleep.",
+      "es": "Mural de arcoíris pastel en tres paredes de un dormitorio infantil compartido en Sitges: alegre y divertido, pero sereno para dormir.",
+      "ca": "Mural d'arc de Sant Martí pastel en tres parets d'un dormitori infantil compartit a Sitges: alegre i divertit, però serè per dormir."
+    }
   },
   {
     "slug": "hot-air-balloons",
@@ -518,6 +588,16 @@
         "orientation": "portrait",
         "image": "hot-air-balloons-5"
       }
-    ]
+    ],
+    "searchTitle": {
+      "en": "Playroom Mural in Sitges",
+      "es": "Mural para cuarto de juegos en Sitges",
+      "ca": "Mural per a sala de jocs a Sitges"
+    },
+    "searchDescription": {
+      "en": "Vintage-style hot air balloons float above pastel beach huts in this hand-painted children's playroom mural for a family home in Sitges.",
+      "es": "Globos aerostáticos de estilo vintage sobre casetas de playa en tonos pastel: un mural pintado a mano para un cuarto de juegos infantil en Sitges.",
+      "ca": "Globus aerostàtics d'estil vintage sobre casetes de platja en tons pastel: un mural pintat a mà per a una sala de jocs infantil a Sitges."
+    }
   }
 ]

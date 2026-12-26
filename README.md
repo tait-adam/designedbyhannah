@@ -2,7 +2,7 @@
 
 Plain HTML website in English, Spanish and Catalan. Every page contains its full text, so search engines and AI agents can read it without running JavaScript.
 
-- `content/` – what the site says. `en.json`, `es.json`, `ca.json` hold page text; `projects.json` holds the mural projects; `images.json` lists photo sizes; `site.json` holds the email, social links and form address.
+- `content/` – what the site says. `en.json`, `es.json`, `ca.json` hold page text; `projects.json` holds the mural projects; `images.json` lists photo sizes; `photo-descriptions.json` describes each photo for search engines and screen readers; `last-changed.json` is maintained automatically for the sitemap; `site.json` holds the email, social links and form address.
 - `src/` – styling, the small script and original logo/portrait files.
 - `docs/` – the finished website. Generated: don't edit by hand.
 
