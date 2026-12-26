@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "work": "Treballs",
+    "about": "Sobre mi",
+    "contact": "Contacte",
+    "openMenu": "Obrir menú",
+    "closeMenu": "Tancar menú",
+    "home": "Designed by Hannah - Inici"
+  },
+  "footer": {
+    "brand": "Designed by Hannah",
+    "email": "Enviar correu a la Hannah",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "location": "Barcelona"
+  },
+  "home": {
+    "eyebrow": "Artista muralista a Barcelona",
+    "title": "Espais bonics en llocs bonics",
+    "metaTitle": "Designed by Hannah — Artista muralista a Barcelona",
+    "metaDescription": "Artista muralista personalitzada a Barcelona que ofereix murals a mida per a llars i negocis. Dissenys pintats a mà."
+  },
+  "about": {
+    "metaTitle": "Sobre mi — Designed by Hannah",
+    "metaDescription": "Coneix la Hannah, artista muralista establerta a Barcelona que crea murals a mida pintats a mà per a llars i negocis de la regió.",
+    "portraitAlt": "La Hannah, artista muralista, al costat d'un dels seus murals botànics pintats a mà",
+    "portraitCaption": "Hannah — Artista muralista, Barcelona",
+    "headingLine1": "Murals a mida,",
+    "headingEmphasis": "pintats a mà",
+    "headingLine2": "amb cura.",
+    "intro1": "Soc una artista muralista establerta a Barcelona, especialitzada en dissenys a mida pintats a mà per a espais tant residencials com comercials. M'apassiona crear interiors que se sentin cuidats i únics: espais que no només són bonics, sinó que milloren de debò la manera com es viuen.",
+    "intro2": "No hi ha dos projectes iguals. Col·laboro estretament amb cada client per desenvolupar dissenys que responguin al caràcter de l'espai, a la qualitat de la llum i a la manera com s'utilitza l'estança. Des de dormitoris serens fins a divertides zones infantils i entorns comercials acuradament dissenyats, el meu treball sempre s'adapta tant al lloc com a les persones que l'habiten.",
+    "card1Title": "Color i paleta",
+    "card1Body": "Un fort sentit del color sustenta tot el que creo. Construeixo paletes que resulten equilibrades i harmonioses, alhora que aporten riquesa i profunditat a l'espai.",
+    "card2Title": "Detall per capes",
+    "card2Body": "Les capes, la textura i el detall fi són elements clau en el meu treball, de vegades complementats amb acabats com el pa d'or per afegir llum i dimensió.",
+    "card3Title": "Atmosfera duradora",
+    "card3Body": "Més enllà de la transformació visual, es tracta de crear entorns que resultin còmodes, inspiradors i veritablement connectats amb qui els fa servir cada dia.",
+    "closingEyebrow": "Treballant per tota Barcelona",
+    "closingStatement": "Col·laboro amb propietaris, interioristes i negocis creatius per reimaginar interiors, transformant parets buides o infrautilitzades en espais amb identitat i atmosfera.",
+    "closingCta": "Veure treballs recents"
+  },
+  "contact": {
+    "metaTitle": "Contacte — Designed by Hannah",
+    "metaDescription": "Posa't en contacte amb la Hannah per encarregar un mural a mida pintat a mà per a la teva llar o negoci a la zona de Barcelona.",
+    "title": "Posa't en contacte",
+    "intro": "Tens una idea per a un mural, una col·laboració creativa en ment o simplement vols saludar? M'encantaria saber de tu. Omple el formulari i et respondré tan aviat com pugui.",
+    "nameLegend": "Nom",
+    "firstName": "Nom",
+    "lastName": "Cognoms",
+    "email": "Correu electrònic",
+    "subject": "Assumpte",
+    "message": "Missatge",
+    "required": "(obligatori)",
+    "subscribe": "Subscriu-te per rebre novetats",
+    "submit": "Enviar",
+    "submitting": "Enviant…",
+    "validation": {
+      "firstName": "El nom és obligatori",
+      "lastName": "Els cognoms són obligatoris",
+      "email": "Introdueix un correu electrònic vàlid",
+      "subject": "L'assumpte és obligatori",
+      "message": "El missatge és obligatori"
+    },
+    "toast": {
+      "successTitle": "Missatge enviat",
+      "successBody": "Gràcies per escriure — em posaré en contacte aviat.",
+      "errorTitle": "Alguna cosa ha anat malament",
+      "errorBody": "Torna-ho a provar d'aquí a un moment."
+    }
+  },
+  "article": {
+    "back": "Tornar al portafoli",
+    "continue": "Continua explorant",
+    "notFound": "No trobat",
+    "ctaEyebrow": "Encarrega un mural",
+    "ctaHeading": "Creem alguna cosa per al teu espai",
+    "ctaButton": "Comencem a parlar",
+    "ctaBody": "Estic especialitzada en la creació de murals personalitzats per a interiors i exteriors tant residencials com comercials. Cada disseny es desenvolupa acuradament en funció del seu entorn, tenint en compte l'espai, els seus ocupants i l'entorn que l'envolta.",
+    "ctaClosing": "Si busques una artista muralista personalitzada a la zona de Barcelona, col·laboro estretament amb els clients per aportar dissenys acurats i transformadors als seus espais."
+  },
+  "language": {
+    "label": "Idioma",
+    "en": "EN",
+    "es": "ES",
+    "ca": "CA"
+  }
+}

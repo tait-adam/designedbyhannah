@@ -1,0 +1,10 @@
+# Public repository: only the website files below are ever included.
+/*
+!/.gitignore
+!/README.md
+!/build.py
+!/preview.py
+!/content/
+!/src/
+!/docs/
+.DS_Store

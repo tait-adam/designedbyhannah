@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "work": "Work",
+    "about": "About",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Designed by Hannah - Home"
+  },
+  "footer": {
+    "brand": "Designed by Hannah",
+    "email": "Email Hannah",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "location": "Barcelona"
+  },
+  "home": {
+    "eyebrow": "Mural artist in Barcelona",
+    "title": "Beautiful Spaces in Beautiful Places",
+    "metaTitle": "Designed by Hannah — Custom Mural Artist in Barcelona",
+    "metaDescription": "Custom mural artist in Barcelona offering bespoke wall murals for homes and businesses. Hand-painted designs."
+  },
+  "about": {
+    "metaTitle": "About — Designed by Hannah",
+    "metaDescription": "Meet Hannah, a Barcelona-based mural artist creating bespoke, hand-painted murals for homes and businesses across the region.",
+    "portraitAlt": "Hannah, mural artist, standing beside one of her hand-painted botanical murals",
+    "portraitCaption": "Hannah — Mural Artist, Barcelona",
+    "headingLine1": "Bespoke murals,",
+    "headingEmphasis": "hand-painted",
+    "headingLine2": "with care.",
+    "intro1": "I'm a mural artist based in Barcelona, specialising in bespoke, hand-painted designs for both residential and commercial spaces. I'm passionate about creating interiors that feel considered and unique—spaces that not only look beautiful, but genuinely enhance how they are experienced.",
+    "intro2": "No two projects are the same. I collaborate closely with each client to develop designs that respond to the character of the space, the quality of light, and the way the room is used. From peaceful bedrooms to playful children's areas and thoughtfully designed commercial environments, my work is always tailored to suit both the setting and the people within it.",
+    "card1Title": "Colour & Palette",
+    "card1Body": "A strong sense of colour underpins everything I create. I build palettes that feel balanced and harmonious, while still bringing richness and depth to a space.",
+    "card2Title": "Layered Detail",
+    "card2Body": "Layering, texture, and fine detail are key elements in my work, sometimes complemented by finishes such as gold leaf to add highlights and dimension.",
+    "card3Title": "Lasting Atmosphere",
+    "card3Body": "Beyond the visual transformation, it's about creating environments that feel comfortable, inspiring, and truly connected to those who use them every day.",
+    "closingEyebrow": "Working across Barcelona",
+    "closingStatement": "Partnering with homeowners, interior designers, and creative businesses to reimagine interiors—transforming blank or underused walls into spaces with identity and atmosphere.",
+    "closingCta": "View recent work"
+  },
+  "contact": {
+    "metaTitle": "Contact — Designed by Hannah",
+    "metaDescription": "Get in touch with Hannah to commission a bespoke hand-painted mural for your home or business in the Barcelona area.",
+    "title": "Get in touch",
+    "intro": "Have an idea for a mural, a creative collaboration in mind, or simply want to say hello? I'd love to hear from you. Fill out the form below and I'll get back to you as soon as I can.",
+    "nameLegend": "Name",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "required": "(required)",
+    "subscribe": "Sign up for news and updates",
+    "submit": "Submit",
+    "submitting": "Sending…",
+    "validation": {
+      "firstName": "First name is required",
+      "lastName": "Last name is required",
+      "email": "Please enter a valid email",
+      "subject": "Subject is required",
+      "message": "Message is required"
+    },
+    "toast": {
+      "successTitle": "Message sent",
+      "successBody": "Thanks for reaching out — I'll be in touch soon.",
+      "errorTitle": "Something went wrong",
+      "errorBody": "Please try again in a moment."
+    }
+  },
+  "article": {
+    "back": "Back to portfolio",
+    "continue": "Continue exploring",
+    "notFound": "Not found",
+    "ctaEyebrow": "Commission a mural",
+    "ctaHeading": "Let's make something for your space",
+    "ctaButton": "Start a conversation",
+    "ctaBody": "I specialise in creating bespoke murals for both residential and commercial interiors and exteriors. Each design is carefully developed in response to its setting, with consideration given to the space, its occupants, and the surrounding environment.",
+    "ctaClosing": "If you are seeking a custom mural artist in the Barcelona area, I collaborate closely with clients to bring thoughtful, transformative designs to their spaces."
+  },
+  "language": {
+    "label": "Language",
+    "en": "EN",
+    "es": "ES",
+    "ca": "CA"
+  }
+}

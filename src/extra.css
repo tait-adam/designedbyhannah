@@ -1,0 +1,30 @@
+
+/* ---- Additions for the static version ---- */
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer}
+.lang summary::-webkit-details-marker{display:none}
+.lang-menu{position:absolute;right:0;top:calc(100% + .5rem);z-index:60;min-width:8rem;padding:.25rem;background:hsl(var(--popover));border:1px solid hsl(var(--border));border-radius:.25rem;box-shadow:0 4px 12px rgb(0 0 0/.1);letter-spacing:normal}
+.lang-menu a{display:flex;align-items:center;gap:.5rem;padding:.375rem .5rem;font-size:.875rem;border-radius:.125rem}
+.lang-menu a:hover,.lang-menu a:focus{background:hsl(var(--accent));color:hsl(var(--accent-foreground));outline:none}
+#mobile-nav{visibility:hidden}
+#mobile-nav.open{visibility:visible;max-height:16rem;opacity:1;border-color:hsl(var(--border))}
+.site-header.solid{background:hsl(var(--background)/.85);backdrop-filter:blur(12px);border-bottom:1px solid hsl(var(--border));box-shadow:0 1px 2px rgb(0 0 0/.05)}
+/* Project body: one copy of the content, phone order via --o, desktop order from the HTML */
+.story{display:flex;flex-direction:column;gap:2rem;max-width:70ch;margin-inline:auto}
+.story .row{display:contents}
+.story .item{order:var(--o)}
+.story figure.first{margin-top:3rem;margin-bottom:1rem}
+@media (min-width:1024px){
+  .story{display:block;max-width:1200px}
+  .story .row{display:block}
+  .story .row+.row{margin-top:5rem}
+  .story .pair{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+  .story .single{max-width:600px;margin-inline:auto}
+  .story .item+p.item{margin-top:1.5rem}
+  .story figure.first{margin:0}
+}
+.check{appearance:none;width:1rem;height:1rem;flex:none;border:1px solid hsl(var(--border)/.8);border-radius:.125rem;cursor:pointer}
+.check:checked{background:hsl(var(--primary)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/.85rem no-repeat}
+.toast{position:fixed;right:1rem;bottom:1rem;z-index:100;max-width:26rem;padding:1.25rem 1.5rem;background:hsl(var(--background));border:1px solid hsl(var(--border));border-radius:.25rem;box-shadow:0 8px 24px rgb(0 0 0/.12)}
+.toast.error{background:hsl(var(--destructive));color:hsl(var(--destructive-foreground))}
+.toast[hidden]{display:none}

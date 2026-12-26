@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "work": "Trabajos",
+    "about": "Sobre mí",
+    "contact": "Contacto",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "home": "Designed by Hannah - Inicio"
+  },
+  "footer": {
+    "brand": "Designed by Hannah",
+    "email": "Enviar correo a Hannah",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "location": "Barcelona"
+  },
+  "home": {
+    "eyebrow": "Artista muralista en Barcelona",
+    "title": "Espacios bonitos en lugares bonitos",
+    "metaTitle": "Designed by Hannah — Artista muralista en Barcelona",
+    "metaDescription": "Artista muralista personalizada en Barcelona que ofrece murales a medida para hogares y negocios. Diseños pintados a mano."
+  },
+  "about": {
+    "metaTitle": "Sobre mí — Designed by Hannah",
+    "metaDescription": "Conoce a Hannah, artista muralista afincada en Barcelona que crea murales a medida pintados a mano para hogares y negocios de la región.",
+    "portraitAlt": "Hannah, artista muralista, junto a uno de sus murales botánicos pintados a mano",
+    "portraitCaption": "Hannah — Artista muralista, Barcelona",
+    "headingLine1": "Murales a medida,",
+    "headingEmphasis": "pintados a mano",
+    "headingLine2": "con dedicación.",
+    "intro1": "Soy una artista muralista afincada en Barcelona, especializada en diseños a medida pintados a mano para espacios tanto residenciales como comerciales. Me apasiona crear interiores que se sientan cuidados y únicos: espacios que no solo son bonitos, sino que mejoran de verdad la forma en que se viven.",
+    "intro2": "No hay dos proyectos iguales. Colaboro estrechamente con cada cliente para desarrollar diseños que respondan al carácter del espacio, a la calidad de la luz y a la manera en que se usa la estancia. Desde dormitorios serenos hasta divertidas zonas infantiles y entornos comerciales cuidadosamente diseñados, mi trabajo siempre se adapta tanto al lugar como a las personas que lo habitan.",
+    "card1Title": "Color y paleta",
+    "card1Body": "Un fuerte sentido del color sustenta todo lo que creo. Construyo paletas que resultan equilibradas y armoniosas, aportando al mismo tiempo riqueza y profundidad al espacio.",
+    "card2Title": "Detalle por capas",
+    "card2Body": "Las capas, la textura y el detalle fino son elementos clave en mi trabajo, a veces complementados con acabados como el pan de oro para añadir luz y dimensión.",
+    "card3Title": "Atmósfera duradera",
+    "card3Body": "Más allá de la transformación visual, se trata de crear entornos que resulten cómodos, inspiradores y verdaderamente conectados con quienes los usan a diario.",
+    "closingEyebrow": "Trabajando por toda Barcelona",
+    "closingStatement": "Colaboro con propietarios, interioristas y negocios creativos para reimaginar interiores, transformando paredes vacías o infrautilizadas en espacios con identidad y atmósfera.",
+    "closingCta": "Ver trabajos recientes"
+  },
+  "contact": {
+    "metaTitle": "Contacto — Designed by Hannah",
+    "metaDescription": "Ponte en contacto con Hannah para encargar un mural a medida pintado a mano para tu hogar o negocio en la zona de Barcelona.",
+    "title": "Ponte en contacto",
+    "intro": "¿Tienes una idea para un mural, una colaboración creativa en mente o simplemente quieres saludar? Me encantaría saber de ti. Rellena el formulario y te responderé lo antes posible.",
+    "nameLegend": "Nombre",
+    "firstName": "Nombre",
+    "lastName": "Apellidos",
+    "email": "Correo electrónico",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "required": "(obligatorio)",
+    "subscribe": "Suscríbete para recibir novedades",
+    "submit": "Enviar",
+    "submitting": "Enviando…",
+    "validation": {
+      "firstName": "El nombre es obligatorio",
+      "lastName": "Los apellidos son obligatorios",
+      "email": "Introduce un correo electrónico válido",
+      "subject": "El asunto es obligatorio",
+      "message": "El mensaje es obligatorio"
+    },
+    "toast": {
+      "successTitle": "Mensaje enviado",
+      "successBody": "Gracias por escribir — me pondré en contacto pronto.",
+      "errorTitle": "Algo ha salido mal",
+      "errorBody": "Inténtalo de nuevo en un momento."
+    }
+  },
+  "article": {
+    "back": "Volver al portafolio",
+    "continue": "Sigue explorando",
+    "notFound": "No encontrado",
+    "ctaEyebrow": "Encarga un mural",
+    "ctaHeading": "Creemos algo para tu espacio",
+    "ctaButton": "Empecemos a hablar",
+    "ctaBody": "Me especializo en la creación de murales personalizados para interiores y exteriores tanto residenciales como comerciales. Cada diseño se desarrolla cuidadosamente en función de su entorno, teniendo en cuenta el espacio, sus ocupantes y el entorno que lo rodea.",
+    "ctaClosing": "Si buscas una artista muralista personalizada en la zona de Barcelona, colaboro estrechamente con los clientes para aportar diseños cuidados y transformadores a sus espacios."
+  },
+  "language": {
+    "label": "Idioma",
+    "en": "EN",
+    "es": "ES",
+    "ca": "CA"
+  }
+}

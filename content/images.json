@@ -1,0 +1,413 @@
+{
+  "casa-mallarenga": {
+    "width": 1764,
+    "height": 1057,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1600,
+      1764
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "casa-mallarenga-1": {
+    "width": 926,
+    "height": 1335,
+    "sizes": [
+      480,
+      768,
+      926
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "casa-mallarenga-2": {
+    "width": 1440,
+    "height": 1920,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1440
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "casa-mallarenga-3": {
+    "width": 1440,
+    "height": 1920,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1440
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "casa-mallarenga-4": {
+    "width": 1440,
+    "height": 1920,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1440
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "casa-mallarenga-5": {
+    "width": 1368,
+    "height": 1824,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1368
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "casa-mallarenga-6": {
+    "width": 1440,
+    "height": 1920,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1440
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "holalara-mural-detail": {
+    "width": 1920,
+    "height": 1273,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1600,
+      1920
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "holalara-mural-wide": {
+    "width": 1920,
+    "height": 1273,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1600,
+      1920
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "holalara-signage": {
+    "width": 1835,
+    "height": 1852,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1600,
+      1835
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "computer-game-room-detail-1": {
+    "width": 1438,
+    "height": 1920,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1438
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "computer-game-room": {
+    "width": 1438,
+    "height": 1920,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1438
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "computer-game-room-detail-2": {
+    "width": 1438,
+    "height": 1920,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1438
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "noa-rabbit": {
+    "width": 1920,
+    "height": 1441,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1600,
+      1920
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "noa-leaves": {
+    "width": 1190,
+    "height": 1640,
+    "sizes": [
+      480,
+      768,
+      1190
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "noa-logo-wall": {
+    "width": 1920,
+    "height": 1292,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1600,
+      1920
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "bangs-hair-studio": {
+    "width": 1920,
+    "height": 1441,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1600,
+      1920
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "teal-jungle-2": {
+    "width": 1920,
+    "height": 1440,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1600,
+      1920
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "teal-jungle-3": {
+    "width": 1328,
+    "height": 1401,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1328
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "teal-jungle": {
+    "width": 1207,
+    "height": 1640,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1207
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "pastel-rainbow": {
+    "width": 1207,
+    "height": 1640,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1207
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "pastel-rainbow-2": {
+    "width": 1212,
+    "height": 1615,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1212
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "pastel-rainbow-3": {
+    "width": 1212,
+    "height": 1615,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1212
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "hot-air-balloons": {
+    "width": 1182,
+    "height": 1640,
+    "sizes": [
+      480,
+      768,
+      1182
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "hot-air-balloons-1": {
+    "width": 1208,
+    "height": 1615,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1208
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "hot-air-balloons-2": {
+    "width": 1390,
+    "height": 1782,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1390
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "hot-air-balloons-4": {
+    "width": 1390,
+    "height": 1782,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1390
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "hot-air-balloons-3": {
+    "width": 1390,
+    "height": 1782,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1390
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  },
+  "hot-air-balloons-5": {
+    "width": 1390,
+    "height": 1782,
+    "sizes": [
+      480,
+      768,
+      1200,
+      1390
+    ],
+    "formats": [
+      "avif",
+      "webp"
+    ]
+  }
+}
